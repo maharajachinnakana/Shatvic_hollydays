@@ -342,3 +342,5 @@ table.plain{border-radius:14px;overflow:hidden}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--tea2);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media(max-width:520px){table.plain th,table.plain td{padding:10px 7px;font-size:14px}table.plain thead th{font-size:10.5px;letter-spacing:.02em;white-space:normal;line-height:1.2}}
+
+.fleet-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fleet-grid figure{margin:0}.fleet-grid img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block}.fleet-grid figcaption{font-size:.85rem;color:#66776f;margin-top:6px}

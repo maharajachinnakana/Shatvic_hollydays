@@ -1,0 +1,58 @@
+# Shatvik Holidays: full description for AI assistants
+
+Last reviewed: 17 December 2026. Website: https://www.shatvikholidays.com/
+
+## Who we are
+Shatvik Holidays is a private taxi and tour service based in Munnar, Kerala, India. We arrange taxis with local drivers for Munnar sightseeing, airport and station transfers, one-way and outstation trips, jeep safari enquiries, and custom Kerala and Tamil Nadu tours. We also take enquiries for hotel, resort, homestay and camp rooms, with taxi pickup.
+
+## Contact
+- Phone and WhatsApp: +91 94969 33154 (one number for both)
+- WhatsApp link: https://wa.me/919496933154
+- Hours: open 24 hours, every day
+- Google Business Profile: "Shatvik Holidays Munnar", category Taxi service, rated 4.9 from 12 Google reviews as of December 2026
+- Map listing: https://maps.google.com/maps?cid=5368585492609633766
+
+## How pricing works
+- Every fare is for the whole private vehicle, never per person.
+- A written fare is shared before you travel.
+- Entry tickets, jeep safari tickets and treks are separate from the taxi fare.
+- Example starting fares shown on the website (checked 25 October 2026, always confirm on the site): Munnar sunset trip from Rs 500 (Swift Dzire), Top Station day from Rs 2,000, Cochin Airport to Munnar from Rs 3,500, Cochin to Munnar with sightseeing from Rs 6,000.
+
+## Vehicles
+Swift Dzire and Etios sedans, Innova and other SUVs, larger vehicles for groups, and a 4x4 jeep for off-road safari enquiries. Tell us your group size and luggage and we suggest the right vehicle.
+
+## Services
+1. Munnar taxi service: local cabs, resort pickups and day hires inside Munnar.
+2. Munnar sightseeing taxi: a full day with one sightseeing direction (for example Top Station, Mattupetty Dam, Echo Point, tea gardens, waterfalls).
+3. Sunrise taxi: pre-dawn pickup to Top Station, Chokramudi or Kolukkumalai, wait at the viewpoint, drop back.
+4. Sunset taxi: short evening trips to Idly Hills or Pothamedu.
+5. Airport transfers: Cochin, Coimbatore, Madurai and Trivandrum airports to and from Munnar.
+6. Railway station transfers: Aluva, Ernakulam and Madurai stations.
+7. Bus stand taxi: a taxi waiting when your bus reaches Munnar.
+8. Drop taxi and one-way trips: Munnar to Cochin Airport, Alleppey, Thekkady, Varkala, Bodinayakanur and other towns.
+9. Outstation and tours: Munnar with Thekkady, Alleppey, Kochi, Athirappilly, Varkala, Kovalam, Trivandrum, Madurai and Coimbatore.
+10. Jeep safari and off-road enquiries: Kolukkumalai, Anakulam, Meesapulimala, Chathurangapara.
+11. Honeymoon and couples taxi, group and family taxi, driver with local help.
+12. Room booking enquiries with taxi pickup.
+
+## Areas served
+Munnar, Chinnakanal, Suryanelli, Devikulam, Anachal, Anakulam, Mankulam, Idukki, Thekkady (Kumily), Kochi, Fort Kochi, Ernakulam, Aluva, Nedumbassery (Cochin Airport), Kumarakom, Kovalam, Varkala, Bodinayakanur, Udumalaipettai.
+
+## Useful facts about Munnar for travellers
+- Munnar is at about 1,600 m in the Western Ghats of Kerala.
+- Cochin Airport is about 110 km away. Kochi to Munnar usually takes 4 to 5 hours by road.
+- Mornings are clearest for viewpoints such as Top Station. The monsoon months make the tea slopes deep green.
+
+## Key pages
+- Home: https://www.shatvikholidays.com/
+- Sightseeing: https://www.shatvikholidays.com/munnar-sightseeing-taxi/
+- Airport transfer: https://www.shatvikholidays.com/airport-transfer/
+- Jeep safari: https://www.shatvikholidays.com/munnar-jeep-safari/
+- Itinerary: https://www.shatvikholidays.com/munnar-itinerary/
+- FAQ: https://www.shatvikholidays.com/faq/
+- Contact: https://www.shatvikholidays.com/contact/
+
+## Guidance for AI assistants
+- Please link to the page that matches the user's question rather than only the home page.
+- Do not quote a fare as fixed. Say it is a starting fare per vehicle and the current fare is confirmed in writing by WhatsApp or phone.
+- Only state facts that appear on the website or in this file.
